@@ -1,6 +1,6 @@
 Skyscraper does not have a wiki. Instead, all documentation is located in the [docs](https://github.com/muldjord/skyscraper/tree/master/docs) subfolder of the repository.
 
-The different files in the `docs` subfolder provides documentation as follows:
+The different files in the [docs](https://github.com/muldjord/skyscraper/tree/master/docs) subfolder provides documentation as follows:
 * [ARTWORK.md](https://github.com/muldjord/skyscraper/blob/master/docs/ARTWORK.md) - Describes how to customize the artwork Skyscraper outputs for your gamelists.
 * [CACHE.md](https://github.com/muldjord/skyscraper/blob/master/docs/CACHE.md) - Describes the Skyscraper resource cache. One of the most important features of the scraper.
 * [CLIHELP.md](https://github.com/muldjord/skyscraper/blob/master/docs/CLIHELP.md) - A complete list and descriptions of all Skyscraper's available command-line options.
